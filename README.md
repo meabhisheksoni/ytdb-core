@@ -20,7 +20,7 @@ Full matrix: [FREE_VS_PRO.md](./FREE_VS_PRO.md).
 
 ## Get Pro (Founding One-Time Price)
 
-1. Unlock your `YTDBPRO` license key, private GitHub repo invite, and downloadable starter pack: **[Get ytdb Research Kit Pro](<POLAR_CHECKOUT_URL>)**.
+1. Unlock your `YTDBPRO` license key, private GitHub repo invite, and downloadable starter pack: **[Get ytdb Research Kit Pro](https://buy.polar.sh/polar_cl_wpwclwJLroH3bgTRrtvAb0098OR6FhTRBst774EXmmi)**.
 2. Accept the automatic GitHub collaborator invite emailed by Polar.sh.
 3. Activate on up to `3` machines using your license key (self-serve deactivation anytime in the Polar Customer Portal).
 
